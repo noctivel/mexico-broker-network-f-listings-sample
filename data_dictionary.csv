@@ -1,0 +1,40 @@
+column,data_type,description,non_null_pct_sampled_file
+id,string,"Row identifier of this copy, made by Noctivel. It is not the source's listing number, cannot be turned back into a web address and differs from the identifier of the same row in any other copy or in the full dataset.",100
+operation_type,string,"Operation as the source states it: Venta (sale), Renta (rent) or 'Venta y renta'.",99.99
+property_type,string,"Property type in a short common vocabulary (Casa, Casa en condominio, Departamento, Terreno, Local comercial, Oficina, Bodega / Nave industrial, Edificio, Rancho / Finca, Hotel, Consultorio, Desarrollo, Plaza / Centro comercial, Otro).",99.53
+property_type_source,string,Property type label exactly as the record gives it.,99.53
+price_amount,float,"Asking price (not a closing price) in price_currency. A value with 10 or more integer digits is not credible and is left empty (7 rows in the 8,127-record file; flag_price_removed = 1).",99.29
+price_currency,string,"MXN or USD, as the source states it. Prices are not converted.",99.37
+price_period,string,"For rentals: the period the source states ('Por Mes', 'Por Año'…). Not reliable: amounts marked as yearly are the size of monthly rents.",20.91
+location_state,string,"State, written with the names of the 32 federal entities.",99.99
+location_municipality,string,"Municipality (or Mexico City borough), name as in CONAPO's list of municipalities (2020 marginalization index).",99.68
+location_municipality_code,string,"Five-digit official (INEGI) municipality code, as in CONAPO's list of municipalities (2020 marginalization index).",99.68
+location_municipality_method,string,"How the municipality was assigned: 'source_city_name' (the source gives no municipality: it is assigned only where the city name the source gives is that of a single official municipality of that state, in full or in its short or long form, or is a locality in the alias table in the README of the full dataset; not checked against the coordinates). Names are compared ignoring accents, case and punctuation. In 104 rows of the 8,127-record file the match is a short or long form of the official name ('Naucalpan' for 'Naucalpan de Juárez', or the name without 'La' or 'El'), accepted only when a single municipality of the state fits; in 875 rows it comes from the alias table, whose entries apply only within their own state.",99.68
+location_city,string,City or locality as the source names it (not a municipality). Values shaped like a street or house number were emptied.,99.99
+location_neighborhood,string,"Colonia / neighborhood as the source writes it, not normalized. Values shaped like a street or house number were emptied.",99.04
+latitude,float,Latitude as the record gives it (not verified against the address).,99.99
+longitude,float,Longitude as the record gives it (not verified against the address).,99.99
+bedrooms,integer,Bedrooms as the record states it. 0 or blank in the source is delivered empty.,64.09
+bathrooms,float,Full bathrooms as the record states it. 0 or blank in the source is delivered empty.,64.16
+half_bathrooms,integer,The source's count of toilet rooms. Where it equals the number of bathrooms it may be a total rather than half bathrooms.,41.47
+parking_spaces,integer,Parking spaces. 0 or blank in the source is delivered empty (none or not stated).,61.76
+area_built_m2,float,"Built area in square metres (living area where no built area is given). A value with 10 or more integer digits is not credible and is left empty (2 rows in the 8,127-record file; those rows have flag_area_anomaly = 1).",73.74
+area_land_m2,float,"Land area in square metres. 0 or blank in the source is delivered empty. A value with 10 or more integer digits is not credible and is left empty (2 rows in the 8,127-record file; those rows have flag_area_anomaly = 1).",76.61
+year_built,integer,"Construction year as the record states it, when it is a year from 1900 to 2030.",32.41
+collected_at,datetime,"When Noctivel's software saved the listing (local time, Mexico). A few listings read again later carry the later date.",100
+flag_no_price,integer,1 when there is no price.,100
+flag_source_hides_price,integer,1 when the source marks the price as not to be shown on the web. The price is not delivered.,100
+flag_price_removed,integer,"1 when the source's price field held a value of 10 or more digits; it was removed because it is not a credible price and may be a phone number. 7 rows in the 8,127-record file.",100
+flag_price_low,integer,"1 when the price is implausibly low for a total price (sale under MXN 50,000 or USD 2,500; rent under MXN 500 or USD 25): often a price per m² or a placeholder.",100
+flag_price_high,integer,"1 when the price is implausibly high (sale over USD 50 million; rent over MXN 5 million or USD 250,000). An MXN sale price above 1,000 million has 10 or more digits and is removed instead (flag_price_removed).",100
+flag_area_anomaly,integer,"1 when an area is negative, between 0 and 5 m², or huge (built over 100,000 m², land over 10 million m²), or when a value of 10 or more digits was removed from an area field (it may be a phone number).",100
+flag_rooms_anomaly,integer,"1 when bedrooms, bathrooms or half bathrooms are negative, or over 50 on anything but a hotel or a building; or when parking spaces are negative, or over 50 on a house or apartment.",100
+flag_bedrooms_default,integer,"1 when a listing of five non-residential types (land, office, shop, warehouse, building) carries bedrooms; check before using.",100
+flag_age_anomaly,integer,1 when the construction year in the record is not between 1900 and 2030; year_built is empty.,100
+flag_no_coordinates,integer,1 when there are no coordinates.,100
+flag_coords_outside_mexico,integer,1 when the coordinates fall outside Mexico's bounding box.,100
+flag_coords_repeated,integer,1 when 10 or more listings of the complete file share exactly the same coordinates (a development or a default map point).,100
+flag_not_shown_online,integer,"1 when the source marks the record as not to be shown on the internet. It is 0 on every row of the 8,127-record file. The 98 marked records of the complete file are left out of it.",100
+flag_state_unresolved,integer,1 when the state in the record is empty or is not one of the 32 entities.,100
+flag_repeated_content,integer,"1 when an earlier row of the complete file has the same operation, type, price, areas and description. No row is deleted. It was computed with the description, which this edition does not include.",100
+flag_empty_record,integer,1 when the source returned a record with no listing facts.,100
