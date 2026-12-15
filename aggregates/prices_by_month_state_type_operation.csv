@@ -1,0 +1,158 @@
+month,month_basis,state_code,state,property_type,operation_type,currency,listings,priced_listings,price_p25,price_median,price_p75,area_priced_listings,price_per_m2_median
+2026-02,collection date,02,Baja California,Casa,Renta,MXN,61,61,14000,16000,22650,47,150
+2026-02,collection date,02,Baja California,Casa,Venta,MXN,128,128,2000000,3490000,4894375,115,27434
+2026-02,collection date,02,Baja California,Casa,Venta,USD,17,17,249000,350000,485108,13,1880
+2026-02,collection date,02,Baja California,Departamento,Renta,MXN,36,36,11500,16000,18000,33,230
+2026-02,collection date,02,Baja California,Departamento,Venta,MXN,15,15,2227500,3200000,5097500,14,37455
+2026-02,collection date,02,Baja California,Local comercial,Renta,MXN,20,20,13000,13725,16000,20,310
+2026-02,collection date,02,Baja California,Oficina,Renta,MXN,10,10,12825,19250,30150,10,264
+2026-02,collection date,02,Baja California,Terreno,Venta,MXN,23,23,359500,1080000,2500000,,
+2026-02,collection date,02,Baja California,Terreno,Venta,USD,25,25,60000,161745,200000,,
+2026-02,collection date,03,Baja California Sur,Casa,Venta,MXN,23,23,2333000,4650000,6600000,23,31719
+2026-02,collection date,03,Baja California Sur,Terreno,Venta,MXN,46,45,1800000,3550000,5833146,,
+2026-02,collection date,05,Coahuila,Bodega / Nave industrial,Renta,MXN,13,13,66000,115000,160000,13,80
+2026-02,collection date,05,Coahuila,Casa,Renta,MXN,36,36,14375,18495,28000,27,93
+2026-02,collection date,05,Coahuila,Casa,Venta,MXN,194,194,2300000,3500000,6200000,188,17041
+2026-02,collection date,05,Coahuila,Departamento,Renta,MXN,19,19,12000,17500,21750,15,240
+2026-02,collection date,05,Coahuila,Departamento,Venta,MXN,15,15,2217500,3800000,4272587,12,42123
+2026-02,collection date,05,Coahuila,Local comercial,Renta,MXN,11,11,12250,18000,25927,11,170
+2026-02,collection date,05,Coahuila,Terreno,Venta,MXN,85,85,1500000,3192000,12000000,,
+2026-02,collection date,07,Chiapas,Casa,Venta,MXN,37,36,1797500,2750000,3875000,26,15405
+2026-02,collection date,07,Chiapas,Casa en condominio,Venta,MXN,11,11,4000000,4800000,6585000,,
+2026-02,collection date,07,Chiapas,Terreno,Venta,MXN,34,34,1025000,2570000,5425000,,
+2026-02,collection date,08,Chihuahua,Bodega / Nave industrial,Renta,MXN,26,25,37700,50000,75292,25,95
+2026-02,collection date,08,Chihuahua,Bodega / Nave industrial,Renta,USD,22,21,3000,4500,7000,20,7
+2026-02,collection date,08,Chihuahua,Bodega / Nave industrial,Venta,MXN,16,16,3375000,7291250,10375000,15,11723
+2026-02,collection date,08,Chihuahua,Casa,Renta,MXN,108,108,16500,19500,24625,35,141
+2026-02,collection date,08,Chihuahua,Casa,Venta,MXN,315,314,1800000,3132811,4575000,254,19323
+2026-02,collection date,08,Chihuahua,Departamento,Renta,MXN,43,43,13650,17000,20000,,
+2026-02,collection date,08,Chihuahua,Departamento,Venta,MXN,18,18,2488750,4172058,6185847,10,17928
+2026-02,collection date,08,Chihuahua,Edificio,Venta,MXN,13,13,4000000,5400000,11300000,11,17969
+2026-02,collection date,08,Chihuahua,Local comercial,Renta,MXN,46,45,13000,20000,38000,44,258
+2026-02,collection date,08,Chihuahua,Local comercial,Venta,MXN,26,26,1500000,2795000,5212500,24,12546
+2026-02,collection date,08,Chihuahua,Oficina,Renta,MXN,10,,,,,,
+2026-02,collection date,08,Chihuahua,Otro,Venta,MXN,11,11,2692500,10170000,13000000,,
+2026-02,collection date,08,Chihuahua,Terreno,Renta,MXN,12,12,25000,40000,63828,,
+2026-02,collection date,08,Chihuahua,Terreno,Venta,MXN,109,109,1400000,2350000,4950000,10,44875
+2026-02,collection date,08,Chihuahua,Terreno,Venta,USD,18,17,1234735,5334066,8000000,,
+2026-02,collection date,09,Ciudad de México,Bodega / Nave industrial,Renta,MXN,11,11,38500,65000,115000,11,140
+2026-02,collection date,09,Ciudad de México,Casa,Renta,MXN,14,14,33000,40000,70250,14,156
+2026-02,collection date,09,Ciudad de México,Casa,Venta,MXN,139,139,6150000,10200000,16600000,139,31348
+2026-02,collection date,09,Ciudad de México,Casa en condominio,Venta,MXN,38,38,7550000,10500000,19347500,38,35023
+2026-02,collection date,09,Ciudad de México,Departamento,Renta,MXN,53,53,18000,26000,34000,52,290
+2026-02,collection date,09,Ciudad de México,Departamento,Venta,MXN,254,254,3300000,5321750,7000000,253,48125
+2026-02,collection date,09,Ciudad de México,Edificio,Venta,MXN,24,24,9900000,17600000,26875000,22,22318
+2026-02,collection date,09,Ciudad de México,Oficina,Renta,MXN,37,37,32000,46000,76000,37,407
+2026-02,collection date,09,Ciudad de México,Oficina,Renta,USD,19,19,1247,1247,1561,19,97
+2026-02,collection date,09,Ciudad de México,Oficina,Venta,MXN,18,18,3141750,7825000,17125000,18,55826
+2026-02,collection date,09,Ciudad de México,Terreno,Venta,MXN,45,45,6200000,13000000,40569200,12,28809
+2026-02,collection date,10,Durango,Casa,Venta,MXN,20,20,1330000,2575000,3962500,20,12122
+2026-02,collection date,10,Durango,Terreno,Venta,MXN,16,16,1212500,1865000,3880982,,
+2026-02,collection date,11,Guanajuato,Casa,Venta,MXN,89,89,3150000,5650000,10800000,83,23795
+2026-02,collection date,11,Guanajuato,Casa en condominio,Venta,MXN,23,23,3425000,6175000,7080860,23,32737
+2026-02,collection date,11,Guanajuato,Departamento,Venta,MXN,28,28,3689255,4500000,5743733,27,33537
+2026-02,collection date,11,Guanajuato,Terreno,Venta,MXN,110,110,1164934,2292500,4995000,,
+2026-02,collection date,13,Hidalgo,Casa,Venta,MXN,11,11,1260000,3790000,7800000,11,16082
+2026-02,collection date,13,Hidalgo,Terreno,Venta,MXN,26,26,1645919,4019250,21006615,,
+2026-02,collection date,14,Jalisco,Bodega / Nave industrial,Venta,MXN,14,14,5803704,10137049,16369674,,
+2026-02,collection date,14,Jalisco,Casa,Renta,MXN,12,12,14800,16900,31175,,
+2026-02,collection date,14,Jalisco,Casa,Venta,MXN,77,77,3000000,4400000,6800000,75,24545
+2026-02,collection date,14,Jalisco,Casa en condominio,Renta,MXN,27,27,15500,20500,42450,24,138
+2026-02,collection date,14,Jalisco,Casa en condominio,Venta,MXN,129,129,3432000,5100000,7250000,120,29752
+2026-02,collection date,14,Jalisco,Departamento,Renta,MXN,26,26,11175,20500,26000,25,218
+2026-02,collection date,14,Jalisco,Departamento,Venta,MXN,156,156,2792500,4013000,5622500,143,60367
+2026-02,collection date,14,Jalisco,Local comercial,Renta,MXN,11,11,15801,45024,56640,11,405
+2026-02,collection date,14,Jalisco,Local comercial,Venta,MXN,11,11,2890000,4000904,8000000,11,42850
+2026-02,collection date,14,Jalisco,Terreno,Venta,MXN,157,157,1573620,2592502,9060000,10,39773
+2026-02,collection date,15,Estado de México,Casa,Renta,MXN,14,14,13000,22500,26000,14,108
+2026-02,collection date,15,Estado de México,Casa,Venta,MXN,158,158,3223750,7220000,11937500,156,22752
+2026-02,collection date,15,Estado de México,Casa en condominio,Venta,MXN,63,63,2300000,3250000,9575000,62,21605
+2026-02,collection date,15,Estado de México,Departamento,Renta,MXN,19,19,20000,22000,43450,19,274
+2026-02,collection date,15,Estado de México,Departamento,Venta,MXN,129,129,5300000,8900000,14200000,128,38593
+2026-02,collection date,15,Estado de México,Local comercial,Renta,MXN,10,10,25000,87000,167500,10,341
+2026-02,collection date,15,Estado de México,Local comercial,Venta,MXN,13,13,3500000,7500000,14000000,13,39526
+2026-02,collection date,15,Estado de México,Terreno,Venta,MXN,137,134,2516635,8285445,22000000,12,25795
+2026-02,collection date,16,Michoacán,Casa,Venta,MXN,51,51,1940000,2800000,5292500,45,21538
+2026-02,collection date,16,Michoacán,Casa en condominio,Venta,MXN,15,15,3250000,3851780,4925000,15,24621
+2026-02,collection date,16,Michoacán,Terreno,Venta,MXN,17,17,756000,1800000,5200000,,
+2026-02,collection date,17,Morelos,Casa,Venta,MXN,78,78,3038750,8275000,17675000,78,21336
+2026-02,collection date,17,Morelos,Casa en condominio,Venta,MXN,26,26,1775000,3545000,4800000,26,19697
+2026-02,collection date,17,Morelos,Departamento,Venta,MXN,16,16,1900000,2220000,3062500,16,22229
+2026-02,collection date,17,Morelos,Terreno,Venta,MXN,81,81,950000,2359760,6000000,,
+2026-02,collection date,18,Nayarit,Casa en condominio,Venta,MXN,12,12,3125250,4750000,6370000,12,35711
+2026-02,collection date,18,Nayarit,Departamento,Venta,MXN,25,25,3100000,7213450,10339735,25,60174
+2026-02,collection date,19,Nuevo León,Bodega / Nave industrial,Renta,MXN,14,14,100000,238230,593802,13,130
+2026-02,collection date,19,Nuevo León,Casa,Renta,MXN,41,41,15000,21000,25000,32,129
+2026-02,collection date,19,Nuevo León,Casa,Venta,MXN,114,114,1762500,2910000,5037500,107,19477
+2026-02,collection date,19,Nuevo León,Departamento,Renta,MXN,12,12,18000,21000,23500,12,227
+2026-02,collection date,19,Nuevo León,Departamento,Venta,MXN,30,30,2950000,3650000,4613672,30,49667
+2026-02,collection date,19,Nuevo León,Rancho / Finca,Venta,MXN,14,14,2772500,4495000,5675000,13,21846
+2026-02,collection date,19,Nuevo León,Terreno,Venta,MXN,75,75,1800000,3340350,9528268,,
+2026-02,collection date,21,Puebla,Casa,Venta,MXN,32,32,3450000,4597500,8845000,31,20089
+2026-02,collection date,21,Puebla,Departamento,Venta,MXN,99,99,2124925,3201979,3592500,98,31120
+2026-02,collection date,21,Puebla,Terreno,Venta,MXN,30,30,1404620,3349438,12116606,,
+2026-02,collection date,22,Querétaro,Bodega / Nave industrial,Renta,MXN,21,21,25000,40000,61457,21,100
+2026-02,collection date,22,Querétaro,Bodega / Nave industrial,Venta,MXN,29,29,4100150,7068094,9081747,28,16867
+2026-02,collection date,22,Querétaro,Casa,Renta,MXN,41,41,16000,29000,36000,37,122
+2026-02,collection date,22,Querétaro,Casa,Venta,MXN,206,205,3590000,4980000,8653000,202,22479
+2026-02,collection date,22,Querétaro,Casa en condominio,Venta,MXN,25,25,2950000,4580000,6750000,24,22652
+2026-02,collection date,22,Querétaro,Departamento,Renta,MXN,44,44,15000,18250,24463,41,186
+2026-02,collection date,22,Querétaro,Departamento,Venta,MXN,60,59,2750000,3500000,4775000,58,31319
+2026-02,collection date,22,Querétaro,Local comercial,Renta,MXN,12,11,15250,20000,30500,11,257
+2026-02,collection date,22,Querétaro,Local comercial,Venta,MXN,22,22,2725000,5800000,8550000,22,37935
+2026-02,collection date,22,Querétaro,Oficina,Renta,MXN,14,14,13583,16250,21750,14,336
+2026-02,collection date,22,Querétaro,Terreno,Venta,MXN,147,146,1500000,2500000,6115273,,
+2026-02,collection date,23,Quintana Roo,Casa,Venta,MXN,14,14,3815000,7025000,11110000,14,28402
+2026-02,collection date,23,Quintana Roo,Departamento,Renta,MXN,21,21,10500,15000,20000,19,192
+2026-02,collection date,23,Quintana Roo,Departamento,Venta,MXN,140,140,3547495,4451098,5962500,132,47218
+2026-02,collection date,23,Quintana Roo,Departamento,Venta,USD,22,22,172000,262500,606750,22,3646
+2026-02,collection date,23,Quintana Roo,Terreno,Venta,MXN,43,43,941250,2272000,4009680,,
+2026-02,collection date,23,Quintana Roo,Terreno,Venta,USD,10,10,266500,779500,1536600,,
+2026-02,collection date,24,San Luis Potosí,Bodega / Nave industrial,Renta,MXN,10,10,35000,77500,90000,10,63
+2026-02,collection date,24,San Luis Potosí,Casa,Renta,MXN,26,26,13500,17000,24500,17,100
+2026-02,collection date,24,San Luis Potosí,Casa,Venta,MXN,125,125,2040000,3195000,5980000,118,18319
+2026-02,collection date,24,San Luis Potosí,Departamento,Renta,MXN,10,10,15750,22500,25875,,
+2026-02,collection date,24,San Luis Potosí,Departamento,Venta,MXN,42,42,1702389,2275000,3409000,41,21624
+2026-02,collection date,24,San Luis Potosí,Terreno,Venta,MXN,58,57,835200,2100000,5500000,,
+2026-02,collection date,25,Sinaloa,Casa,Renta,MXN,19,19,10000,12500,18000,12,107
+2026-02,collection date,25,Sinaloa,Casa,Venta,MXN,92,92,2845000,4225000,7087500,85,23856
+2026-02,collection date,25,Sinaloa,Casa en condominio,Venta,MXN,22,22,4037500,6025000,9603650,19,24666
+2026-02,collection date,25,Sinaloa,Departamento,Renta,MXN,29,29,12500,17000,25000,22,207
+2026-02,collection date,25,Sinaloa,Departamento,Venta,MXN,117,116,2750000,3300000,5819568,110,42146
+2026-02,collection date,25,Sinaloa,Departamento,Venta,USD,12,12,350000,400000,526250,10,3045
+2026-02,collection date,25,Sinaloa,Local comercial,Renta,MXN,10,10,12500,19000,30000,10,160
+2026-02,collection date,25,Sinaloa,Terreno,Venta,MXN,60,60,1500000,4237500,13362500,,
+2026-02,collection date,28,Tamaulipas,Casa,Venta,MXN,13,13,1875000,3500000,5828000,12,21857
+2026-02,collection date,29,Tlaxcala,Terreno,Venta,MXN,19,19,1311050,1720000,12967800,,
+2026-02,collection date,31,Yucatán,Casa,Venta,MXN,35,35,3520000,5000000,8150000,35,22739
+2026-02,collection date,31,Yucatán,Casa en condominio,Venta,MXN,12,12,3268750,4475000,7300000,12,20825
+2026-02,collection date,31,Yucatán,Departamento,Venta,MXN,16,16,2817500,3550000,5856250,16,38473
+2026-02,collection date,31,Yucatán,Terreno,Venta,MXN,64,63,710800,1800000,49956584,,
+2026-03,collection date,02,Baja California,Casa,Venta,MXN,17,17,3000000,4021500,4500000,16,28565
+2026-03,collection date,05,Coahuila,Casa,Venta,MXN,34,34,2308750,2882000,4560000,34,16848
+2026-03,collection date,05,Coahuila,Terreno,Venta,MXN,11,11,1222150,1944436,3144500,,
+2026-03,collection date,08,Chihuahua,Casa,Renta,MXN,26,26,15625,18000,21750,,
+2026-03,collection date,08,Chihuahua,Casa,Venta,MXN,23,22,2500000,3400000,4277500,13,16667
+2026-03,collection date,08,Chihuahua,Departamento,Renta,MXN,14,14,11850,15500,19750,,
+2026-03,collection date,08,Chihuahua,Terreno,Venta,MXN,10,10,1075000,4319180,10275000,,
+2026-03,collection date,09,Ciudad de México,Casa,Venta,MXN,11,11,5490000,9900000,18600000,11,33578
+2026-03,collection date,09,Ciudad de México,Departamento,Renta,MXN,14,14,17875,25500,32000,13,227
+2026-03,collection date,09,Ciudad de México,Departamento,Venta,MXN,21,21,3150000,4600000,7200000,21,48387
+2026-03,collection date,11,Guanajuato,Terreno,Venta,MXN,12,12,598200,1525934,5821698,,
+2026-03,collection date,14,Jalisco,Casa,Venta,MXN,10,10,3037500,5895077,8400000,10,30211
+2026-03,collection date,14,Jalisco,Casa en condominio,Venta,MXN,17,17,3990000,5073990,10500000,16,26148
+2026-03,collection date,14,Jalisco,Departamento,Venta,MXN,29,29,2810000,4359747,5406842,26,56614
+2026-03,collection date,14,Jalisco,Terreno,Venta,MXN,19,19,1809360,2250000,12450000,,
+2026-03,collection date,15,Estado de México,Casa,Venta,MXN,19,19,8149500,10000000,14200000,19,26178
+2026-03,collection date,15,Estado de México,Departamento,Venta,MXN,11,11,6275000,12100000,20750000,10,45927
+2026-03,collection date,15,Estado de México,Terreno,Venta,MXN,13,13,5300000,7167000,21219000,,
+2026-03,collection date,16,Michoacán,Casa,Venta,MXN,16,16,2374750,4073745,4437500,16,23171
+2026-03,collection date,17,Morelos,Casa,Venta,MXN,12,12,1995000,2900000,9175000,12,15360
+2026-03,collection date,19,Nuevo León,Casa,Renta,MXN,12,12,11500,14000,19500,,
+2026-03,collection date,19,Nuevo León,Casa,Venta,MXN,17,17,1690000,3800000,5200000,17,20367
+2026-03,collection date,19,Nuevo León,Terreno,Venta,MXN,11,11,837850,4500000,13975000,,
+2026-03,collection date,22,Querétaro,Casa,Venta,MXN,11,11,4205000,4790000,8750000,10,25329
+2026-03,collection date,22,Querétaro,Terreno,Venta,MXN,13,13,900000,2800000,13650000,,
+2026-03,collection date,23,Quintana Roo,Departamento,Venta,MXN,22,22,5750000,5950000,6847500,21,46522
+2026-03,collection date,24,San Luis Potosí,Casa,Venta,MXN,15,15,2311668,4300000,8525000,13,18454
+2026-03,collection date,25,Sinaloa,Casa,Venta,MXN,10,10,1536750,1995000,4045000,,

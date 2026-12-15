@@ -1,0 +1,173 @@
+state_code,state,municipality_code,municipality,property_type,operation_type,currency,listings,priced_listings,price_p25,price_median,price_p75,area_priced_listings,price_per_m2_median
+02,Baja California,02002,Mexicali,Casa,Renta,MXN,64,64,13000,15750,22163,49,141
+02,Baja California,02002,Mexicali,Casa,Venta,MXN,131,131,2001222,3500000,4696250,120,27497
+02,Baja California,02002,Mexicali,Departamento,Renta,MXN,35,35,11500,16000,18000,32,230
+02,Baja California,02002,Mexicali,Departamento,Venta,MXN,12,12,2423750,3950000,6158750,11,43750
+02,Baja California,02002,Mexicali,Local comercial,Renta,MXN,22,22,13000,14400,15950,22,305
+02,Baja California,02002,Mexicali,Oficina,Renta,MXN,11,11,13150,19000,29100,11,242
+02,Baja California,02002,Mexicali,Terreno,Venta,MXN,21,21,650000,1080000,2500000,,
+02,Baja California,02004,Tijuana,Casa,Venta,MXN,12,12,2175000,2775000,3967500,,
+03,Baja California Sur,03003,La Paz,Casa,Venta,MXN,25,25,2266000,4650000,6900000,25,31773
+03,Baja California Sur,03003,La Paz,Terreno,Venta,MXN,44,44,1605000,3272500,5301798,,
+05,Coahuila,05004,Arteaga,Terreno,Venta,MXN,17,17,2000000,3750000,7200000,,
+05,Coahuila,05027,Ramos Arizpe,Terreno,Venta,MXN,11,11,25448147,57150000,97946468,,
+05,Coahuila,05030,Saltillo,Casa,Renta,MXN,16,16,19000,26000,30500,11,94
+05,Coahuila,05030,Saltillo,Casa,Venta,MXN,71,71,2500250,3600000,7275000,69,19872
+05,Coahuila,05030,Saltillo,Terreno,Venta,MXN,17,17,2979100,10389000,21905870,,
+05,Coahuila,05035,Torreón,Bodega / Nave industrial,Renta,MXN,13,13,49000,70500,142350,13,70
+05,Coahuila,05035,Torreón,Casa,Renta,MXN,24,24,13000,17000,18248,20,85
+05,Coahuila,05035,Torreón,Casa,Venta,MXN,142,142,2296000,3175000,5200000,139,15437
+05,Coahuila,05035,Torreón,Departamento,Renta,MXN,19,19,10750,13500,21750,19,240
+05,Coahuila,05035,Torreón,Departamento,Venta,MXN,14,14,2158750,3916181,4283880,11,42465
+05,Coahuila,05035,Torreón,Terreno,Venta,MXN,46,46,1131785,1997218,3397500,,
+07,Chiapas,07101,Tuxtla Gutiérrez,Casa,Venta,MXN,32,31,1824500,2900000,3900000,23,16174
+07,Chiapas,07101,Tuxtla Gutiérrez,Casa en condominio,Venta,MXN,11,11,4000000,4800000,6585000,,
+07,Chiapas,07101,Tuxtla Gutiérrez,Terreno,Venta,MXN,16,16,1075000,2200000,4900000,,
+08,Chihuahua,08019,Chihuahua,Bodega / Nave industrial,Renta,MXN,17,17,39000,72153,75292,17,95
+08,Chihuahua,08019,Chihuahua,Casa,Renta,MXN,12,12,15375,17500,19250,,
+08,Chihuahua,08019,Chihuahua,Casa,Venta,MXN,68,68,1737500,3350000,6262500,62,18847
+08,Chihuahua,08019,Chihuahua,Local comercial,Renta,MXN,10,10,18875,27053,33384,10,349
+08,Chihuahua,08019,Chihuahua,Terreno,Venta,MXN,38,38,1267500,2735000,6267694,,
+08,Chihuahua,08037,Juárez,Bodega / Nave industrial,Renta,USD,24,23,3098,4500,7000,22,7
+08,Chihuahua,08037,Juárez,Bodega / Nave industrial,Venta,MXN,11,11,5000000,7900000,10750000,10,11659
+08,Chihuahua,08037,Juárez,Casa,Renta,MXN,121,121,16500,20000,25000,36,145
+08,Chihuahua,08037,Juárez,Casa,Venta,MXN,264,262,1850000,3050000,4500000,200,19764
+08,Chihuahua,08037,Juárez,Departamento,Renta,MXN,49,49,13800,16500,20000,12,163
+08,Chihuahua,08037,Juárez,Departamento,Venta,MXN,14,14,3787500,5400000,7866116,,
+08,Chihuahua,08037,Juárez,Local comercial,Renta,MXN,39,38,12250,15500,35750,37,250
+08,Chihuahua,08037,Juárez,Local comercial,Venta,MXN,19,19,1160000,2700000,4175000,17,12349
+08,Chihuahua,08037,Juárez,Terreno,Venta,MXN,63,63,1388200,2100000,3990700,,
+08,Chihuahua,08037,Juárez,Terreno,Venta,USD,22,21,674215,2430000,6008875,,
+09,Ciudad de México,09003,Coyoacán,Casa,Venta,MXN,15,15,7090000,11800000,14750000,15,37603
+09,Ciudad de México,09003,Coyoacán,Departamento,Venta,MXN,16,16,3200000,3822285,4912500,16,44819
+09,Ciudad de México,09004,Cuajimalpa de Morelos,Departamento,Renta,MXN,17,17,24000,28000,32000,17,329
+09,Ciudad de México,09004,Cuajimalpa de Morelos,Departamento,Venta,MXN,49,49,5200000,6950000,12500000,49,54337
+09,Ciudad de México,09007,Iztapalapa,Casa,Venta,MXN,15,15,2575000,3500000,5647500,15,20000
+09,Ciudad de México,09008,La Magdalena Contreras,Casa,Venta,MXN,10,10,8692500,10625000,18162500,10,25262
+09,Ciudad de México,09010,Álvaro Obregón,Casa,Venta,MXN,29,29,7890000,14300000,28000000,29,32754
+09,Ciudad de México,09010,Álvaro Obregón,Casa en condominio,Venta,MXN,13,13,13900000,17200000,25100000,13,43438
+09,Ciudad de México,09010,Álvaro Obregón,Departamento,Venta,MXN,37,37,3150000,6400000,7937072,37,44871
+09,Ciudad de México,09010,Álvaro Obregón,Oficina,Renta,MXN,12,12,30750,43983,48360,12,480
+09,Ciudad de México,09012,Tlalpan,Casa,Venta,MXN,25,25,7300000,9700000,15000000,25,30629
+09,Ciudad de México,09012,Tlalpan,Casa en condominio,Venta,MXN,10,10,7200000,8300000,8925000,10,33446
+09,Ciudad de México,09012,Tlalpan,Terreno,Venta,MXN,15,15,2675000,8300500,23000000,,
+09,Ciudad de México,09014,Benito Juárez,Casa,Venta,MXN,15,15,9240000,11900000,13174000,15,39750
+09,Ciudad de México,09014,Benito Juárez,Departamento,Renta,MXN,24,24,17450,25750,34925,23,274
+09,Ciudad de México,09014,Benito Juárez,Departamento,Venta,MXN,69,69,3857423,5300000,6750000,69,50311
+09,Ciudad de México,09015,Cuauhtémoc,Departamento,Venta,MXN,36,36,2393065,4600000,6450000,36,55425
+09,Ciudad de México,09016,Miguel Hidalgo,Casa,Venta,MXN,12,12,15725000,23450000,56250000,12,55289
+09,Ciudad de México,09016,Miguel Hidalgo,Departamento,Venta,MXN,32,32,4562500,6975000,17400000,32,51417
+10,Durango,10007,Gómez Palacio,Casa,Venta,MXN,19,19,1320000,1900000,3450000,19,11289
+11,Guanajuato,11003,San Miguel de Allende,Casa,Venta,MXN,67,67,4122000,5399000,8900000,66,26712
+11,Guanajuato,11003,San Miguel de Allende,Casa en condominio,Venta,MXN,18,18,4837500,6500000,7107830,18,36202
+11,Guanajuato,11003,San Miguel de Allende,Departamento,Venta,MXN,18,18,3900000,4499500,4937500,17,32676
+11,Guanajuato,11003,San Miguel de Allende,Terreno,Venta,MXN,70,70,1078311,2067465,3682500,,
+11,Guanajuato,11020,León,Casa,Venta,MXN,24,24,3108750,7575000,14575000,20,20882
+11,Guanajuato,11020,León,Departamento,Venta,MXN,12,12,2583500,6530000,10211250,12,51235
+11,Guanajuato,11020,León,Terreno,Venta,MXN,14,14,1959400,2914112,4987500,,
+14,Jalisco,14009,El Arenal,Terreno,Venta,MXN,11,11,1035000,1250000,5750000,,
+14,Jalisco,14039,Guadalajara,Casa,Venta,MXN,23,23,3974500,5233201,10245000,23,26614
+14,Jalisco,14039,Guadalajara,Departamento,Venta,MXN,85,85,2896736,4300000,5690000,78,65136
+14,Jalisco,14050,Jocotepec,Terreno,Venta,MXN,12,12,2290555,3704681,6795683,,
+14,Jalisco,14058,Mascota,Terreno,Venta,MXN,14,14,2065495,2370000,2370000,,
+14,Jalisco,14067,Puerto Vallarta,Casa en condominio,Venta,MXN,16,16,5350000,5564250,5669200,15,38750
+14,Jalisco,14067,Puerto Vallarta,Departamento,Venta,MXN,35,35,2280180,3380000,6966710,32,49417
+14,Jalisco,14067,Puerto Vallarta,Terreno,Venta,MXN,10,10,924000,924000,1678125,,
+14,Jalisco,14097,Tlajomulco de Zúñiga,Casa en condominio,Venta,MXN,36,36,2351500,3745000,4767500,35,24744
+14,Jalisco,14097,Tlajomulco de Zúñiga,Terreno,Venta,MXN,24,24,1544750,2026478,2387500,,
+14,Jalisco,14098,San Pedro Tlaquepaque,Casa en condominio,Venta,MXN,11,11,3661993,4020368,4469500,11,29349
+14,Jalisco,14101,Tonalá,Terreno,Venta,MXN,10,10,1312500,10941000,38125000,,
+14,Jalisco,14120,Zapopan,Casa,Renta,MXN,10,10,14500,15350,18200,,
+14,Jalisco,14120,Zapopan,Casa,Venta,MXN,30,30,2586250,5015107,7358750,30,25336
+14,Jalisco,14120,Zapopan,Casa en condominio,Renta,MXN,21,21,15500,20500,45000,19,141
+14,Jalisco,14120,Zapopan,Casa en condominio,Venta,MXN,69,69,4250000,6950000,8670000,65,32629
+14,Jalisco,14120,Zapopan,Departamento,Renta,MXN,16,16,9275,16000,23000,16,218
+14,Jalisco,14120,Zapopan,Departamento,Venta,MXN,52,52,2999500,4151500,5406842,46,56325
+14,Jalisco,14120,Zapopan,Terreno,Venta,MXN,35,35,2525000,3990000,9600000,,
+15,Estado de México,15013,Atizapán de Zaragoza,Casa,Venta,MXN,19,19,9600000,10500000,13500000,18,25922
+15,Estado de México,15037,Huixquilucan,Casa,Venta,MXN,38,38,10400000,12995000,19612500,37,31343
+15,Estado de México,15037,Huixquilucan,Departamento,Venta,MXN,114,114,6890000,9635000,17291750,114,42692
+15,Estado de México,15037,Huixquilucan,Terreno,Venta,MXN,24,24,8800000,20410000,26235000,,
+15,Estado de México,15057,Naucalpan de Juárez,Casa,Venta,MXN,35,35,5890000,8950000,10875000,35,23003
+15,Estado de México,15057,Naucalpan de Juárez,Departamento,Venta,MXN,11,11,5525000,8450000,11200000,11,36649
+15,Estado de México,15106,Toluca,Casa,Venta,MXN,12,12,2800000,3000000,4575000,12,14354
+15,Estado de México,15106,Toluca,Casa en condominio,Venta,MXN,11,11,2325000,2615000,4082500,11,20115
+15,Estado de México,15106,Toluca,Terreno,Venta,MXN,20,20,1142000,3091000,6169250,,
+15,Estado de México,15108,Tultepec,Terreno,Venta,MXN,10,10,21933916,35626220,44156250,,
+15,Estado de México,15118,Zinacantepec,Terreno,Venta,MXN,13,13,220000,2032325,3457485,,
+16,Michoacán,16053,Morelia,Casa,Venta,MXN,60,60,2288000,3405675,5288750,56,23107
+16,Michoacán,16053,Morelia,Casa en condominio,Venta,MXN,18,18,3250000,3875890,4875000,18,25471
+16,Michoacán,16053,Morelia,Departamento,Venta,MXN,11,11,1337500,1827000,3511051,10,22808
+16,Michoacán,16053,Morelia,Terreno,Venta,MXN,14,14,795500,1780000,4225500,,
+17,Morelos,17007,Cuernavaca,Casa,Venta,MXN,27,27,7400000,12500000,24250000,27,23538
+17,Morelos,17007,Cuernavaca,Casa en condominio,Venta,MXN,10,10,3612500,4410000,9787500,10,25312
+17,Morelos,17007,Cuernavaca,Departamento,Venta,MXN,11,11,1900000,2500000,3200000,11,22619
+17,Morelos,17007,Cuernavaca,Terreno,Venta,MXN,17,17,5000000,9304781,20000000,,
+17,Morelos,17029,Yautepec,Casa,Venta,MXN,17,17,2700000,2950000,7000000,17,14000
+17,Morelos,17029,Yautepec,Terreno,Venta,MXN,19,19,956250,1062250,2375895,,
+18,Nayarit,18020,Bahía de Banderas,Casa en condominio,Venta,MXN,13,13,3317000,4800000,6360000,13,39660
+18,Nayarit,18020,Bahía de Banderas,Departamento,Venta,MXN,32,32,3550000,7225515,9755335,32,62391
+19,Nuevo León,19006,Apodaca,Casa,Renta,MXN,22,22,12250,15750,22375,15,121
+19,Nuevo León,19006,Apodaca,Casa,Venta,MXN,13,13,1640000,2560000,3350000,12,19880
+19,Nuevo León,19009,Cadereyta Jiménez,Terreno,Venta,MXN,15,15,1118190,1425000,7435000,,
+19,Nuevo León,19018,García,Casa,Venta,MXN,17,17,2700000,3561000,4100000,17,20541
+19,Nuevo León,19021,General Escobedo,Casa,Venta,MXN,18,18,1962500,2390000,4047000,17,19149
+19,Nuevo León,19026,Guadalupe,Casa,Venta,MXN,23,23,1725000,2500000,4400000,21,17327
+19,Nuevo León,19038,Montemorelos,Terreno,Venta,MXN,13,13,475700,1330000,2179200,,
+19,Nuevo León,19039,Monterrey,Casa,Renta,MXN,11,11,22500,24000,34250,,
+19,Nuevo León,19039,Monterrey,Casa,Venta,MXN,24,24,3313250,5450000,10442500,23,26389
+19,Nuevo León,19039,Monterrey,Departamento,Renta,MXN,12,12,18000,20650,25750,12,238
+19,Nuevo León,19039,Monterrey,Departamento,Venta,MXN,17,17,2650000,3400000,4701563,17,56081
+19,Nuevo León,19039,Monterrey,Terreno,Venta,MXN,15,15,2719691,4600000,8240000,,
+19,Nuevo León,19049,Santiago,Terreno,Venta,MXN,10,10,3342763,4065000,5812500,,
+21,Puebla,21114,Puebla,Casa,Venta,MXN,12,12,3525000,7650000,14800000,10,21801
+21,Puebla,21114,Puebla,Departamento,Venta,MXN,21,21,3490000,3770000,3990000,20,32870
+21,Puebla,21119,San Andrés Cholula,Casa,Venta,MXN,10,10,4193750,5337500,8095000,,
+21,Puebla,21119,San Andrés Cholula,Departamento,Venta,MXN,76,76,2104000,3114396,3524500,76,30901
+21,Puebla,21119,San Andrés Cholula,Terreno,Venta,MXN,12,12,1404620,2882500,6088125,,
+22,Querétaro,22006,Corregidora,Casa,Venta,MXN,44,44,3050000,4250000,8900000,44,20425
+22,Querétaro,22006,Corregidora,Terreno,Venta,MXN,28,28,1082250,3050000,5937500,,
+22,Querétaro,22008,Huimilpan,Terreno,Venta,MXN,17,17,848000,990000,2800000,,
+22,Querétaro,22011,El Marqués,Casa,Venta,MXN,32,31,3142500,4100000,4950000,30,20933
+22,Querétaro,22011,El Marqués,Departamento,Venta,MXN,13,13,1990000,2800000,3760000,13,29230
+22,Querétaro,22011,El Marqués,Terreno,Venta,MXN,33,33,1280000,2100000,8295000,,
+22,Querétaro,22014,Querétaro,Bodega / Nave industrial,Venta,MXN,20,20,4232649,6943404,8890506,20,16538
+22,Querétaro,22014,Querétaro,Casa,Renta,MXN,37,37,17500,29000,36500,35,120
+22,Querétaro,22014,Querétaro,Casa,Venta,MXN,133,133,3900000,5750000,8890000,130,24377
+22,Querétaro,22014,Querétaro,Casa en condominio,Venta,MXN,13,12,4247500,5374500,10825000,12,22652
+22,Querétaro,22014,Querétaro,Departamento,Renta,MXN,38,38,17000,18975,23950,37,186
+22,Querétaro,22014,Querétaro,Departamento,Venta,MXN,45,44,3000000,3635000,4800000,44,31764
+22,Querétaro,22014,Querétaro,Local comercial,Renta,MXN,10,,,,,,
+22,Querétaro,22014,Querétaro,Local comercial,Venta,MXN,21,21,2700000,5600000,8900000,21,37975
+22,Querétaro,22014,Querétaro,Oficina,Renta,MXN,16,16,13750,16000,21250,16,351
+22,Querétaro,22014,Querétaro,Terreno,Venta,MXN,71,70,1850625,2615064,5221000,,
+23,Quintana Roo,23005,Benito Juárez,Departamento,Venta,MXN,18,18,3272171,6109562,8497500,17,45946
+23,Quintana Roo,23005,Benito Juárez,Terreno,Venta,MXN,17,17,1000000,2485750,6500000,,
+23,Quintana Roo,23008,Solidaridad,Departamento,Venta,MXN,14,14,2388500,3905500,6700000,12,31421
+23,Quintana Roo,23009,Tulum,Departamento,Renta,MXN,14,14,9750,16750,21500,14,180
+23,Quintana Roo,23009,Tulum,Departamento,Venta,MXN,121,121,3828220,5164357,5950000,115,47227
+23,Quintana Roo,23009,Tulum,Departamento,Venta,USD,16,16,174750,231791,479000,16,3196
+23,Quintana Roo,23011,Puerto Morelos,Terreno,Venta,MXN,21,21,960000,1150000,2442977,,
+24,San Luis Potosí,24021,Mexquitic de Carmona,Departamento,Venta,MXN,10,10,1747500,1874156,1971527,10,16934
+24,San Luis Potosí,24028,San Luis Potosí,Bodega / Nave industrial,Renta,MXN,12,12,40250,77500,90000,12,84
+24,San Luis Potosí,24028,San Luis Potosí,Casa,Renta,MXN,29,29,12000,16500,23000,18,100
+24,San Luis Potosí,24028,San Luis Potosí,Casa,Venta,MXN,112,112,2164906,3755000,6360000,103,18810
+24,San Luis Potosí,24028,San Luis Potosí,Departamento,Renta,MXN,15,15,16000,22000,25250,12,148
+24,San Luis Potosí,24028,San Luis Potosí,Departamento,Venta,MXN,36,36,1760196,2775000,3678097,35,24074
+24,San Luis Potosí,24028,San Luis Potosí,Terreno,Venta,MXN,35,35,1403500,2525250,5382822,,
+24,San Luis Potosí,24035,Soledad de Graciano Sánchez,Casa,Venta,MXN,22,22,1357691,2043000,2644325,22,16967
+25,Sinaloa,25006,Culiacán,Casa,Renta,MXN,10,10,7000,9750,10750,,
+25,Sinaloa,25006,Culiacán,Casa,Venta,MXN,36,36,2287500,3675000,5975000,31,20985
+25,Sinaloa,25012,Mazatlán,Casa,Renta,MXN,12,12,13000,16500,18500,,
+25,Sinaloa,25012,Mazatlán,Casa,Venta,MXN,65,65,2495000,4250000,6950000,60,25069
+25,Sinaloa,25012,Mazatlán,Casa en condominio,Venta,MXN,19,19,4475000,6500000,11225000,16,27726
+25,Sinaloa,25012,Mazatlán,Departamento,Renta,MXN,24,24,14625,18000,26000,17,217
+25,Sinaloa,25012,Mazatlán,Departamento,Venta,MXN,113,112,2790000,3295000,5819568,106,42603
+25,Sinaloa,25012,Mazatlán,Departamento,Venta,USD,13,13,350000,350000,485000,11,3287
+25,Sinaloa,25012,Mazatlán,Local comercial,Renta,MXN,11,11,13000,18000,30000,11,162
+25,Sinaloa,25012,Mazatlán,Terreno,Venta,MXN,58,58,1887250,3845000,11920000,,
+31,Yucatán,31013,Conkal,Terreno,Venta,MXN,10,10,738554,11171502,62409632,,
+31,Yucatán,31038,Hunucmá,Terreno,Venta,MXN,15,15,533400,616000,1041178,,
+31,Yucatán,31050,Mérida,Casa,Venta,MXN,29,29,3480000,4700000,6900000,29,22167
+31,Yucatán,31050,Mérida,Departamento,Venta,MXN,13,13,2593685,3050000,4200000,13,37634
+31,Yucatán,31050,Mérida,Terreno,Venta,MXN,25,25,1296479,2700000,53501500,,
