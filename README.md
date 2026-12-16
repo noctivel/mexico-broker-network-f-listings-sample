@@ -8,6 +8,8 @@ These are listing records of the network, not a list of current offers: the sour
 
 **Full dataset:** the complete file has 8,225 listing records, including 98 that the source marks as not to be shown on the internet (flagged). CSV and Parquet, with README and data dictionary. Full file: see [noctivel.com/en/datos/](https://noctivel.com/en/datos/?utm_source=github&utm_medium=dataset&utm_campaign=mexico-broker-network-f-listings-sample) or write to contacto@noctivel.com
 
+**Buy the full file online:** [https://noctivel.gumroad.com/l/broker-network-red-f](https://noctivel.gumroad.com/l/broker-network-red-f)
+
 ## What is in this dataset
 
 | File | What it is |
